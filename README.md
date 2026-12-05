@@ -1,23 +1,23 @@
-# Hello, I'm Muzamil Jamali 👋
+# Hello, I'm Muzamil Jamali
 
-A Computer Science student and software enthusiast passionate about building clean, efficient tools and exploring system-level development and machine learning.
+A Computer Science student and software enthusiast passionate about privacy, Exploring Everything.
 
 ---
 
-# 🔭 What I'm Working On
-- 💻 Building projects focused on Persona needs and contributing to open source.
-- 📚 Diving deeper into Machine Learning.
+# What I'm doing nowdays
+- 💻 Exploring open source.
+- 📚 Diving into Networking, Machine learning.
 - 🛠️ Fine-tuning my Linux workflow and terminal-based environment.
-
+- 🔫 Playing Red Dead Redemption 2.
 ---
 
 ### 🛠️ Languages & Tools
 
 **Languages:**  
-`C` `C++` `Python` `Kotlin` `Rust`
+`C` `C++` `Python` `` ``
 
 **Tools & Environment:**  
-`Linux` `Git` `VS Code` `Shell/CLI`
+`Linux` `Git` `VS Code` `CLI` `Android Studio` `Logisim Evolution`
 
 ---
 
@@ -30,4 +30,4 @@ A Computer Science student and software enthusiast passionate about building cle
 
 # 📫 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muzamil-jamali-4020563ab)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:muzamiljamali128@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:muzamiljamali@proton.me)
