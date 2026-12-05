@@ -23,8 +23,8 @@ A Computer Science student and software enthusiast passionate about privacy, Exp
 
 # ⚡ Quick Facts
 - 💬 Ask me about: Linux customization, shell scripting, or book and movie recommendations.
-- 🎯 Current goal: Mastering lower-level systems concepts and contributing to open-source.
-- ⚡ Fun fact: I watch alot of movies and read novels too.
+- 🎯 Current goal: Learning Python, Exploring Networking & Cloud.
+- ⚡ Fun fact: I watch alot of movies, read novels and plays games too.
 
 ---
 
